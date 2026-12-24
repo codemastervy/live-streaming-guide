@@ -21,7 +21,7 @@ Ordered roughly by how often each one actually happened.
 | H5 not visible in OBS at all | H5 not in Audio Interface mode | Power-cycle the H5 → **Audio Interface** → **Stereo** |
 | Audio in one ear only | Single mic feeding a stereo source | *Advanced Audio Properties* → **Mono** |
 | Echo, howling feedback | Desktop audio unmuted in the OBS mixer | Mute every source except the H5 |
-| Very quiet | Gain set on the H5, not in OBS | Raise input gain on the H5 |
+| Very quiet | H5 input gain too low | Raise the gain on the H5 itself, not in OBS |
 | Intermittent crackle on the lavalier | Low transmitter batteries or RF interference | Fresh batteries; change channel; shorten RF path |
 
 ## Wireless / network camera path

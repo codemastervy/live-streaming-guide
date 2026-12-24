@@ -34,6 +34,15 @@ setting that fixes each one.
 | [docs/05-audio-camera-mic.md](docs/05-audio-camera-mic.md) | Camera-mounted mic chain (music, general events) |
 | [docs/06-obs-configuration.md](docs/06-obs-configuration.md) | End-to-end OBS scene and audio setup |
 | [docs/07-troubleshooting.md](docs/07-troubleshooting.md) | Every failure I hit, and the fix |
+| [docs/08-event-day-card.md](docs/08-event-day-card.md) | One page to print: checks, going live, first fixes |
+| [docs/09-stream-key-and-permission.md](docs/09-stream-key-and-permission.md) | Keeping the stream key safe, and who is on camera |
+
+There is also a small tool that checks a rehearsal recording for the usual faults: no sound, sound in
+one ear, bad levels, a black or frozen picture. It needs Python and [FFmpeg](https://ffmpeg.org).
+
+```sh
+python3 tools/check_recording.py rehearsal.mkv
+```
 
 ## Quick start (the 90-second version)
 
