@@ -36,3 +36,11 @@ or unlisted destination, watch it back on a second device, and check:
 - audio is present, in both ears, at sane levels
 - no echo
 - no dropped frames in the OBS status bar over a sustained 10 minutes
+- the upload speed at the venue is at least twice the bitrate you set
+
+Then run the local recording through the checker, which catches the audio faults that are easy to
+miss on laptop speakers:
+
+```sh
+python3 tools/check_recording.py rehearsal.mkv
+```
